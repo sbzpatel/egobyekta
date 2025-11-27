@@ -1,0 +1,180 @@
+[12-Dec-2017 13:05:29 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:05:29 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:05:29 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:06:41 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:06:41 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:06:41 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:24 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:24 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:24 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:26 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:26 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:26 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:28 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:28 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:28 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:30 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:30 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:30 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:32 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:32 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:32 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:34 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:34 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:34 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:36 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:36 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:36 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:38 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:38 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:38 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:40 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:40 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:40 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:42 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:42 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:42 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:44 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:44 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:44 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:46 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:46 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:46 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:48 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:48 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:48 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:50 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:50 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:50 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:53 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:53 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:53 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:55 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:55 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:55 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:57 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:57 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:57 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:58 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:58 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:11:58 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:01 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:01 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:01 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:02 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:02 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:02 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:04 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:04 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:04 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:06 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:06 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:06 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:07 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:07 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:07 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:09 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:09 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:09 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:11 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:11 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:11 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:13 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:13 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:13 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:15 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:15 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:15 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:17 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:17 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:17 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:19 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:19 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:19 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:21 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:21 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:21 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:23 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:23 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:23 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:25 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:25 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:25 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:27 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:27 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:27 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:30 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:30 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:30 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:32 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:32 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:32 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:35 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:35 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:35 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:37 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:37 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:37 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:39 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:39 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:39 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:41 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:41 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:41 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:43 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:43 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:43 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:45 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:45 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:45 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:47 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:47 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:47 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:49 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:49 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:49 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:52 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:52 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:52 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:54 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:54 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:54 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:56 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:56 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:56 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:58 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:58 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:12:58 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:13:00 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:13:00 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:13:00 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:13:02 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:13:02 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:13:02 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:13:05 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:13:05 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:13:05 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:14:00 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:14:00 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:14:00 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:14:04 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:14:04 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:14:04 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:14:22 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:14:22 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:14:22 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:14:32 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:14:32 Etc/GMT] PHP Warning:  require(admin/libs/library_fnc.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:14:32 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'admin/libs/library_fnc.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/index.php on line 1
+[12-Dec-2017 13:14:34 Etc/GMT] PHP Warning:  mysql_query(): Access denied for user 'root'@'localhost' (using password: NO) in /home/egobyekt/public_html/index.php on line 55
+[12-Dec-2017 13:14:34 Etc/GMT] PHP Warning:  mysql_query(): A link to the server could not be established in /home/egobyekt/public_html/index.php on line 55
+[12-Dec-2017 13:14:34 Etc/GMT] PHP Warning:  mysql_fetch_assoc() expects parameter 1 to be resource, boolean given in /home/egobyekt/public_html/index.php on line 56
+[12-Dec-2017 13:14:34 Etc/GMT] PHP Warning:  mysql_query(): Access denied for user 'root'@'localhost' (using password: NO) in /home/egobyekt/public_html/index.php on line 76
+[12-Dec-2017 13:14:34 Etc/GMT] PHP Warning:  mysql_query(): A link to the server could not be established in /home/egobyekt/public_html/index.php on line 76
+[12-Dec-2017 13:14:34 Etc/GMT] PHP Warning:  mysql_fetch_assoc() expects parameter 1 to be resource, boolean given in /home/egobyekt/public_html/index.php on line 77
+[12-Dec-2017 13:17:14 Etc/GMT] PHP Warning:  mysql_connect(): Access denied for user 'root'@'localhost' (using password: NO) in /home/egobyekt/public_html/admin/libs/config.inc.php on line 12
+[12-Dec-2017 13:17:18 Etc/GMT] PHP Warning:  mysql_connect(): Access denied for user 'root'@'localhost' (using password: NO) in /home/egobyekt/public_html/admin/libs/config.inc.php on line 12
+[13-Dec-2017 08:53:17 Etc/GMT] PHP Warning:  require(phpmailer/PHPMailerAutoload.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/mail.php on line 3
+[13-Dec-2017 08:53:17 Etc/GMT] PHP Warning:  require(phpmailer/PHPMailerAutoload.php): failed to open stream: No such file or directory in /home/egobyekt/public_html/mail.php on line 3
+[13-Dec-2017 08:53:17 Etc/GMT] PHP Fatal error:  require(): Failed opening required 'phpmailer/PHPMailerAutoload.php' (include_path='.:/opt/alt/php54/usr/share/pear:/opt/alt/php54/usr/share/php') in /home/egobyekt/public_html/mail.php on line 3
+[13-Dec-2017 09:02:37 Etc/GMT] PHP Notice:  Undefined index: submit in /home/egobyekt/public_html/mail.php on line 5
